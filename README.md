@@ -1,2 +1,2 @@
 # weex_1_test
-this is an training repo
+# baruch lavy 211316260 golan
